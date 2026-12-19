@@ -1,0 +1,7 @@
+duckdb>=1.1
+pandas>=2.2
+faker>=30.0
+streamlit>=1.40
+pytest>=8.0
+# optional, for LLM summaries
+anthropic>=0.40

@@ -1,0 +1,78 @@
+customer_id,owner_name,nationality,ownership_pct,is_director,is_pep
+C0001,Henry Gabriel Carvalho,NL,100.0,True,False
+C0002,Sean Norton,BR,100.0,True,False
+C0003,Ben Watts,AE,100.0,True,False
+C0004,Eduarda Marques,PA,100.0,True,False
+C0005,Miss Tracy Williams,PA,65.2,True,False
+C0006,Bertram Bruder,PA,44.5,True,True
+C0006,Jörn Beier-Koch II,BR,35.0,False,False
+C0006,Heinz-Dieter Eckbauer-Berger,PT,20.5,False,False
+C0007,Ing. Daniel Zirme B.Sc.,RU,60.5,True,False
+C0007,Ravy Câmara,GB,39.5,False,False
+C0008,Hans-Christian Losekann B.Sc.,IE,35.1,True,False
+C0008,Luitgard Johann,AE,35.0,False,False
+C0008,Osman Jacob,HK,30.0,False,False
+C0009,Lesley Robinson,DE,100.0,True,False
+C0010,Vitória Novais,US,35.9,True,False
+C0010,Viviane Wende,PA,35.5,False,False
+C0011,Dr Maria Freeman,RU,100.0,True,False
+C0012,Allan Kirk,BR,62.1,True,False
+C0012,Benicio da Luz,BR,37.9,False,False
+C0013,Ravy Ferreira,PT,36.8,True,False
+C0013,Dr. Cauã Castro,ES,25.4,False,False
+C0013,Sabrina da Paz,ES,37.8,False,False
+C0014,Arthur Pires,SE,100.0,True,False
+C0015,Mr Ashley Clements,DE,71.5,True,False
+C0016,Wayne Cook,GB,67.2,True,False
+C0016,Margareta Butte-Jüttner,DE,32.8,False,False
+C0017,Tomas Mohaupt,HK,100.0,True,False
+C0018,Lothar Hermann B.A.,AE,38.1,True,False
+C0018,Toralf Schottin,NL,20.5,False,False
+C0019,Maria Helena Porto,DE,34.3,True,False
+C0019,Igor Melo,ES,40.8,False,False
+C0019,Leonard Mills,CY,24.9,False,False
+C0020,Maria Luísa da Mota,IE,71.6,True,False
+C0021,Malcolm Roberts,RU,69.2,True,False
+C0021,James Clarke,NL,30.8,False,False
+C0022,Kate Price-George,FR,73.7,True,False
+C0023,Dr Luke Pollard,US,32.9,True,False
+C0023,Catherine Goddard,PA,41.2,False,False
+C0023,Stephany Pimenta,BR,25.9,False,False
+C0024,Heather Patel-James,DE,32.8,True,False
+C0024,Bruce Norton,SE,35.3,False,False
+C0024,Mark Steckel,PT,31.9,False,False
+C0025,Sarah Moura,HK,48.4,True,False
+C0025,Guilherme Pereira,US,51.6,False,False
+C0026,Matheus Barros,RU,26.0,True,False
+C0026,Arthur Dias,CY,25.1,False,False
+C0026,Dr Liam Khan,US,48.9,False,False
+C0027,Maik Pieper,HK,27.2,True,False
+C0027,Univ.Prof. Claudio Hornich MBA.,GB,51.3,False,False
+C0027,Edward Smith,IE,21.5,False,False
+C0028,Dr Joseph Thomas,PA,23.8,True,True
+C0028,Rosemarie Seifert,NL,33.9,False,False
+C0028,Dr Damien Jones,BR,42.2,False,False
+C0029,Dr. Marliese Martin,RU,61.5,True,False
+C0029,Ana Cecília Siqueira,BR,38.5,False,False
+C0030,Brian Hill,FR,55.4,True,False
+C0030,Dr. Josué Camargo,DE,44.6,False,False
+C0031,Caroline Pimenta,CY,38.5,True,False
+C0031,Denise Matthews,ES,25.0,False,False
+C0031,Prof. Henny Wilmsen MBA.,RU,36.5,False,False
+C0032,Sibille Rose,RU,55.0,True,False
+C0032,Mr Simon Thomas,HK,45.0,False,False
+C0033,Univ.Prof. Eric Birnbaum B.Sc.,NL,100.0,True,False
+C0034,Dr. Sigrun Pärtzelt MBA.,TR,100.0,True,False
+C0035,Murilo Rios,ES,100.0,True,False
+C0036,Sarah Santos,US,23.9,True,False
+C0036,Srta. Laís Freitas,PA,43.8,False,False
+C0036,Dr. Woldemar Eimer MBA.,GB,32.3,False,False
+C0037,Ana Laura Novais,ES,19.9,True,False
+C0037,Lorena Silveira,ES,12.6,False,False
+C0037,Miss Susan Morris,NL,28.3,False,False
+C0038,Mato Keudel-Drubin,RU,100.0,True,False
+C0039,Edeltrud Jacobi Jäckel,AE,31.6,True,False
+C0039,Elliot Quinn,DE,23.4,False,False
+C0039,Bento Novais,BR,45.0,False,False
+C0040,Vitor Gabriel Silveira,GB,53.0,True,False
+C0040,Wendy Patel,SE,47.0,False,False

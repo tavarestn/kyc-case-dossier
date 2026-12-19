@@ -1,0 +1,64 @@
+customer_id,review_date,review_type,outcome
+C0002,2025-05-25,Onboarding EDD,Approved
+C0004,2026-02-07,Periodic review,RFI sent
+C0004,2026-01-01,Onboarding EDD,Approved with monitoring
+C0004,2026-06-01,Event-driven review,Approved with monitoring
+C0005,2026-03-28,Event-driven review,Approved
+C0005,2026-07-20,Onboarding EDD,RFI sent
+C0006,2025-10-13,Onboarding EDD,Approved
+C0006,2025-10-29,Periodic review,Approved
+C0006,2026-12-07,Event-driven review,Approved with monitoring
+C0008,2026-06-30,Periodic review,RFI sent
+C0008,2027-04-27,Event-driven review,Approved
+C0009,2023-04-15,Onboarding EDD,Approved
+C0009,2023-06-12,Onboarding EDD,Approved
+C0010,2024-11-02,Onboarding EDD,Approved
+C0010,2025-04-01,Event-driven review,RFI sent
+C0010,2024-12-07,Periodic review,RFI sent
+C0012,2024-04-08,Onboarding EDD,Approved
+C0013,2024-05-25,Periodic review,Approved with monitoring
+C0013,2024-11-24,Periodic review,Approved
+C0013,2025-03-12,Event-driven review,Approved
+C0014,2023-09-09,Event-driven review,Approved with monitoring
+C0014,2023-07-04,Event-driven review,Approved with monitoring
+C0015,2025-02-25,Periodic review,Approved
+C0016,2024-04-03,Event-driven review,RFI sent
+C0016,2024-07-30,Onboarding EDD,Approved
+C0017,2025-06-06,Onboarding EDD,Approved
+C0017,2025-06-14,Periodic review,Approved
+C0018,2024-07-30,Onboarding EDD,Approved
+C0018,2024-09-28,Periodic review,Approved
+C0018,2025-06-20,Onboarding EDD,Approved
+C0020,2024-10-09,Periodic review,Approved
+C0020,2024-11-13,Event-driven review,Approved
+C0020,2025-10-11,Periodic review,Approved
+C0021,2023-07-02,Event-driven review,Approved
+C0021,2023-08-30,Onboarding EDD,Approved with monitoring
+C0021,2024-01-22,Onboarding EDD,RFI sent
+C0022,2025-04-22,Periodic review,Approved with monitoring
+C0022,2025-06-06,Periodic review,Approved with monitoring
+C0024,2026-08-29,Onboarding EDD,Approved with monitoring
+C0025,2023-04-06,Periodic review,Approved
+C0026,2024-11-01,Periodic review,RFI sent
+C0027,2023-12-03,Onboarding EDD,Approved
+C0027,2023-12-07,Periodic review,Approved
+C0027,2024-06-23,Onboarding EDD,Approved
+C0030,2025-04-29,Event-driven review,Approved with monitoring
+C0030,2025-05-29,Periodic review,Approved
+C0030,2025-12-12,Event-driven review,Approved with monitoring
+C0031,2024-02-15,Event-driven review,Approved
+C0032,2024-06-07,Onboarding EDD,Approved
+C0032,2025-02-24,Onboarding EDD,Approved
+C0033,2024-04-02,Onboarding EDD,Approved with monitoring
+C0033,2024-05-21,Onboarding EDD,Approved
+C0034,2024-04-13,Event-driven review,Approved with monitoring
+C0034,2024-08-21,Event-driven review,Approved
+C0035,2025-12-30,Event-driven review,Approved
+C0035,2026-03-17,Periodic review,Approved
+C0035,2027-03-26,Onboarding EDD,Approved
+C0036,2025-07-09,Onboarding EDD,Approved with monitoring
+C0036,2026-03-18,Event-driven review,Approved
+C0036,2026-07-25,Onboarding EDD,RFI sent
+C0037,2026-05-11,Event-driven review,Approved with monitoring
+C0037,2026-12-28,Onboarding EDD,Approved
+C0037,2027-08-16,Event-driven review,RFI sent

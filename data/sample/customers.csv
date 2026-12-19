@@ -1,0 +1,41 @@
+customer_id,legal_name,registration_country,industry,declared_monthly_turnover_eur,onboarding_date,scenario
+C0001,Barth Stiftung & Co. KGaA,NL,E-commerce (apparel),56000.0,2024-10-29,clean
+C0002,Reising Ebert GmbH,NL,Software development,144000.0,2024-12-25,turnover_spike
+C0003,Roht,PT,E-commerce (apparel),61000.0,2025-10-30,high_risk_corridor
+C0004,Camargo,IE,Restaurant,46000.0,2025-10-07,structuring
+C0005,"Pritchard, McDonald and Wallace",SE,Import/export of electronics,206000.0,2026-01-07,ubo_gap
+C0006,Loos,IE,Real estate agency,106000.0,2025-06-27,pep_ubo
+C0007,Rios,DE,Marketing agency,87000.0,2023-11-10,clean
+C0008,Striebitz,GB,Freight forwarding,161000.0,2026-05-04,clean
+C0009,Hecker Gumprich AG & Co. KG,IE,Software development,133000.0,2022-10-29,turnover_spike
+C0010,"Smith, Baker and Murphy",BR,Marketing agency,47000.0,2024-08-18,ubo_gap
+C0011,Faulkner-Cole,NL,Freight forwarding,259000.0,2024-04-06,clean
+C0012,Bauer,PT,Real estate agency,136000.0,2023-12-21,structuring
+C0013,Pacheco Lopes e Filhos,BR,Restaurant,48000.0,2023-12-30,clean
+C0014,Sampaio,ES,Consulting,84000.0,2023-04-29,clean
+C0015,Weinhold,SE,E-commerce (apparel),107000.0,2024-09-21,ubo_gap
+C0016,"Connor, Carr and Morgan",NL,Restaurant,61000.0,2024-01-10,clean
+C0017,da Cunha,GB,Freight forwarding,277000.0,2025-03-04,clean
+C0018,Pereira Fogaça S.A.,SE,Real estate agency,197000.0,2024-03-06,ubo_gap
+C0019,Connolly-Morris,US,Import/export of electronics,312000.0,2023-07-04,clean
+C0020,Leão Rezende S/A,IE,Marketing agency,85000.0,2024-06-06,ubo_gap
+C0021,"Harper, Taylor and Daly",GB,Marketing agency,68000.0,2023-05-12,structuring
+C0022,Fogaça - EI,IE,Marketing agency,47000.0,2024-11-28,ubo_gap
+C0023,Bolander GmbH & Co. KG,ES,Import/export of electronics,182000.0,2023-01-18,clean
+C0024,Ehlert Scheibe Stiftung & Co. KG,IE,Marketing agency,69000.0,2026-05-04,clean
+C0025,Martins,NL,Consulting,45000.0,2023-03-07,clean
+C0026,Gonçalves - EI,ES,E-commerce (apparel),96000.0,2024-06-02,clean
+C0027,Lee Group,ES,Freight forwarding,173000.0,2023-08-01,clean
+C0028,Smith-Moss,NL,Consulting,55000.0,2023-01-25,pep_ubo
+C0029,Machado,SE,Software development,150000.0,2024-09-13,turnover_spike
+C0030,Macedo,US,E-commerce (apparel),75000.0,2025-01-19,clean
+C0031,Payne-Naylor,US,Real estate agency,200000.0,2023-09-08,high_risk_corridor
+C0032,"Howarth, Nash and Slater",GB,Consulting,42000.0,2024-03-09,structuring
+C0033,"Cox, Smith and Bentley",IE,Consulting,58000.0,2023-11-17,clean
+C0034,Marques,DE,Restaurant,36000.0,2024-01-22,clean
+C0035,Moraes,FR,Marketing agency,47000.0,2025-11-13,clean
+C0036,Castro,US,Consulting,58000.0,2025-06-09,turnover_spike
+C0037,"Williams, Hartley and Clarke",PT,Marketing agency,97000.0,2026-03-27,ubo_gap
+C0038,Rodrigues e Filhos,FR,Marketing agency,87000.0,2025-06-24,clean
+C0039,Rust Scheuermann e.G.,US,Restaurant,33000.0,2025-03-07,clean
+C0040,Willis-Woodward,SE,Marketing agency,71000.0,2023-10-03,structuring
