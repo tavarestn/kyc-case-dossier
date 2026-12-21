@@ -17,6 +17,8 @@ start from analysis instead of data collection.
 
 ## What it produces
 
+![Sample dossier](docs/dossier_preview.png)
+
 For each customer, a Markdown case note ([sample](docs/sample_dossier.md)) with:
 
 | Section | Content |
