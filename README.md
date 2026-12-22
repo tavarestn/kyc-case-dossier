@@ -4,6 +4,7 @@
 ![python](https://img.shields.io/badge/python-3.12-blue)
 ![duckdb](https://img.shields.io/badge/SQL-DuckDB-yellow)
 ![license](https://img.shields.io/badge/license-MIT-green)
+[![demo](https://img.shields.io/badge/live%20demo-try%20in%20browser-ff6b4a)](https://tavarestn.github.io/kyc-case-dossier/)
 
 **Pre-analysis dossiers for KYC business reviews, built with SQL.**
 When a periodic or event-driven review is assigned, an analyst usually spends the first part of the case
@@ -11,6 +12,13 @@ collecting facts that already exist in the data warehouse: inflows and outflows 
 comes from, who owns the company and what happened in earlier reviews. This project compiles those facts
 into a one-page dossier the moment a case is opened, and raises explainable red flags, so the analyst can
 start from analysis instead of data collection.
+
+| | |
+|---|---|
+| **Problem** | A KYC business review starts with manual data collection: volumes, counterparties, owners and past reviews spread across tools. |
+| **Solution** | Four SQL models in DuckDB compile those facts and explainable red flags into a one-page dossier when the case opens. |
+| **Result** | 40 synthetic customers triaged and a full dossier built in under 50 ms each; 13 rated High on turnover, structuring and ownership rules. |
+| **Try it** | **[Live demo in your browser](https://tavarestn.github.io/kyc-case-dossier/)** (no install): pick a customer, read its dossier and the SQL behind it. |
 
 > All data in this repository is **synthetic** and generated with a fixed seed. No real customer,
 > company or transaction is used. This is a personal project and is not affiliated with any employer.
