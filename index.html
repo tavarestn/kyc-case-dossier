@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KYC Case Dossier · live demo</title>
+<meta name="description" content="Pre-analysis KYC dossiers built with SQL, running in your browser on synthetic data.">
+<style>
+  :root { --ink:#14211b; --muted:#5b6b63; --line:#dfe7e2; --bg:#f7faf8; --brand:#0d3b2a; --accent:#ff6b4a; --high:#b42318; --med:#b7791f; --low:#1f7a4d; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:var(--brand); color:#fff; padding:26px 20px 22px; }
+  .wrap { max-width:1180px; margin:0 auto; }
+  h1 { margin:0 0 6px; font-size:27px; }
+  header p { margin:0; color:#cfe3d8; max-width:760px; }
+  header nav { margin-top:12px; display:flex; gap:14px; flex-wrap:wrap; font-size:14px; }
+  header a { color:#fff; }
+  main { padding:20px; }
+  #status { font-size:14px; color:var(--muted); margin:0 0 12px; }
+  .grid { display:grid; grid-template-columns: 380px 1fr; gap:18px; align-items:start; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px; }
+  .card h2 { font-size:15px; margin:0 0 8px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th, td { text-align:left; padding:6px 7px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-weight:600; }
+  #triage tbody tr { cursor:pointer; }
+  #triage tbody tr:hover { background:#f1f6f3; }
+  #triage tbody tr.sel { background:#e6f0ea; }
+  .pill { font-size:12px; font-weight:600; padding:1px 8px; border-radius:999px; color:#fff; white-space:nowrap; }
+  .High { background:var(--high); } .Medium { background:var(--med); } .Low { background:var(--low); }
+  #dossier { font-size:14px; }
+  #dossier h1 { font-size:20px; margin:0 0 6px; }
+  #dossier h2 { font-size:16px; margin:18px 0 6px; color:var(--brand); }
+  #dossier table { margin:4px 0; }
+  #dossier ul { padding-left:20px; }
+  details { margin-top:14px; font-size:13px; }
+  summary { cursor:pointer; color:var(--brand); font-weight:600; }
+  pre { background:#0f1f18; color:#d7efe2; padding:12px; border-radius:8px; overflow:auto; font-size:12px; line-height:1.45; }
+  .note { font-size:13px; color:var(--muted); margin-top:10px; }
+  @media (max-width:900px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>KYC Case Dossier</h1>
+  <p>When a business review is opened, the facts an analyst needs (volumes, counterparties, ownership, history and red flags) are compiled by SQL into a one-page dossier. The analyst starts from analysis, not data collection.</p>
+  <nav>
+    <a href="https://github.com/tavarestn/kyc-case-dossier">GitHub</a>
+    <a href="https://github.com/tavarestn/kyc-case-dossier/tree/main/src/kyc_dossier/sql">SQL models</a>
+    <a href="https://github.com/tavarestn">by Antonio Tavares</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+  <div id="status">Starting Python and DuckDB in your browser…</div>
+  <div class="grid">
+    <div class="card">
+      <h2>Portfolio triage</h2>
+      <div style="max-height:72vh;overflow:auto"><table id="triage"><thead><tr><th>Customer</th><th>Flags</th><th>Rating</th></tr></thead><tbody></tbody></table></div>
+      <p class="note">40 synthetic companies, ranked by number and severity of rule-based flags. Click one to build its dossier.</p>
+    </div>
+    <div class="card">
+      <div id="dossier">Loading…</div>
+      <details><summary>See the SQL that built this</summary><div id="sql"></div></details>
+    </div>
+  </div>
+  <p class="note">All data is <b>synthetic</b> and generated with a fixed seed. This page runs the package's own SQL models and renderer with DuckDB inside your browser (Pyodide); nothing is sent anywhere. The dossier gathers facts: the analyst owns the decision.</p>
+</div></main>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
+let py;
+async function boot() {
+  try {
+    py = await loadPyodide();
+    $("status").textContent = "Loading pandas and DuckDB…";
+    await py.loadPackage(["pandas", "duckdb"]);
+    const bundle = await (await fetch("bundle.json")).json();
+    for (const [path, text] of Object.entries(bundle)) {
+      py.FS.mkdirTree("/home/pyodide/" + path.split("/").slice(0, -1).join("/"));
+      py.FS.writeFile("/home/pyodide/" + path, text);
+    }
+    const sqlHtml = Object.entries(bundle).filter(([p]) => p.endsWith(".sql"))
+      .map(([p, t]) => `<p><b>${esc(p.split("/").pop())}</b></p><pre>${esc(t)}</pre>`).join("");
+    $("sql").innerHTML = sqlHtml;
+    $("status").textContent = "Running the SQL models…";
+    await py.runPythonAsync(`
+import sys, json
+from datetime import date
+sys.path.insert(0, "/home/pyodide")
+from kyc_dossier.pipeline import DossierPipeline
+from kyc_dossier.render import to_markdown
+P = DossierPipeline.from_csv("/home/pyodide/data", as_of=date(2026, 12, 1))
+def overview():
+    return P.portfolio_overview().to_json(orient="records")
+def dossier(cid):
+    return to_markdown(P.build(cid))
+`);
+    const rows = JSON.parse(py.globals.get("overview")());
+    $("triage").querySelector("tbody").innerHTML = rows.map(r =>
+      `<tr data-id="${esc(r.customer_id)}"><td><b>${esc(r.legal_name)}</b><br><span style="color:var(--muted)">${esc(r.customer_id)} · ${esc(r.industry)}</span></td>
+       <td>${r.flags}</td><td><span class="pill ${esc(r.risk_rating)}">${esc(r.risk_rating)}</span></td></tr>`).join("");
+    $("triage").querySelectorAll("tbody tr").forEach(tr => tr.onclick = () => show(tr.dataset.id));
+    $("status").textContent = `Ready · ${rows.length} customers, ${rows.filter(r => r.risk_rating === "High").length} rated High.`;
+    show(rows[0].customer_id);
+  } catch (e) { $("status").textContent = "Could not start Python in this browser: " + e.message; }
+}
+function show(cid) {
+  const t0 = performance.now();
+  const fn = py.globals.get("dossier"); const md = fn(cid); fn.destroy();
+  $("dossier").innerHTML = marked.parse(md);
+  document.querySelectorAll("#triage tbody tr").forEach(tr => tr.classList.toggle("sel", tr.dataset.id === cid));
+  $("status").textContent = $("status").textContent.split(" · built")[0] + ` · built ${cid} in ${(performance.now() - t0).toFixed(0)} ms`;
+}
+boot();
+</script>
+</body>
+</html>
