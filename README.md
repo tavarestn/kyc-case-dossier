@@ -20,6 +20,8 @@ start from analysis instead of data collection.
 | **Result** | 40 synthetic customers triaged and a full dossier built in under 50 ms each; 13 rated High on turnover, structuring and ownership rules. |
 | **Try it** | **[Live demo in your browser](https://tavarestn.github.io/kyc-case-dossier/)** (no install): pick a customer, read its dossier and the SQL behind it. |
 
+[![Live demo](docs/demo.gif)](https://tavarestn.github.io/kyc-case-dossier/)
+
 > All data in this repository is **synthetic** and generated with a fixed seed. No real customer,
 > company or transaction is used. This is a personal project and is not affiliated with any employer.
 
